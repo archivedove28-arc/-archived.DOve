@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+   font-family: "Sour Gummy", sans-serif;
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body{
+   background-color: rgb(255, 184, 202);
+}
+
+header {
+   position: relative;
+   left: 0;
+   top: 0;
+   width: 1005;
+   height: 80px;
+}
+
+header div button{
+   position: absolute;
+   left: 50%;
+   bottom: 1rem;
+   text-align: center;
+   padding-left: 87px;
+   padding-bottom: 20px;
+   top: 55vh;
+   background-image: url('assets/icons/enter\ site\ button.png');
+   height: 36px;
+   width: 60px;
+}
+
+
+a {   
+   text-decoration: none;
+   color: #161616;
+}
+
+a:hover {
+   transform: translate(-50%, -50%);
+      transition: scale(0.5s) ease-in-out;
+   text-decoration:wavy;
+}
+
+
+/*splash screen*/
+
+.intro {
+   position: fixed;
+   z-index: 1;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100vh;
+   background-color: #161616;
+   transition: 1s;
+}
+
+.logo-header {
+   position: absolute;
+   top: 40%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   color: #ffffff;
+}
+
+.logo {
+   position: relative;
+   display: inline-block;
+   bottom: -20px;
+   opacity: 0;
+}
+
+.logo.active {
+   bottom: 0;
+   opacity: 1;
+   transition: ease-in-out 0.5s;
+}
+
+.logo.fade {
+   bottom: 150px;
+   opacity: 0;
+   transition: ease-in-out 0.5s;
+}
